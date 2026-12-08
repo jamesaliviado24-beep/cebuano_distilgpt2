@@ -1,0 +1,9 @@
+# trained models are large; the notebooks recreate them
+models/
+*.safetensors
+*.bin
+checkpoints/
+# Python / Jupyter clutter
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
