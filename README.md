@@ -44,7 +44,9 @@ The untouched DistilGPT2 does not know Cebuano:
 2. Open each notebook in Google Colab, choose **Runtime → Change runtime type → T4 GPU**, then **Run all**: Step 0, then Step 1.
 3. Trained models are saved to `models/` on Drive (not in this repo; the notebook recreates them).
 
-**Corpus:** `data/train.txt` and `data/val.txt` (Cebuano text, not included). Source: _fill in_.
+**Corpus:** Cebuano news text (Cebu local and national news, about 2017–2022), one paragraph per line.
+`data/train.txt`: 19,300 lines, 1.37 million characters. `data/val.txt` (held out, never trained on): 923 lines, 71,000 characters.
+The text files are not included in this repo.
 
 ## Next
 
