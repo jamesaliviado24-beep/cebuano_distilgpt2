@@ -13,6 +13,7 @@ let it **learn the Cebuano words first**, then fine-tuned it with **LoRA**.
 |---|---|---|
 | 0 | `notebooks/Step0_Baseline.ipynb` | Baseline: how GPT-2's tokenizer splits Cebuano, loss on Cebuano text, sample outputs |
 | 1 | `notebooks/Step1b_Cebuano_Tokenizer.ipynb` | Train a 12,000-token Cebuano tokenizer → Stage 1: only the word embeddings learn → Stage 2: LoRA (r=16) |
+| Demo | `notebooks/Demo_Cebuano_Model.ipynb` | Load our final model and generate Cebuano from any prompt (greedy and top-p) |
 
 ## Results (Step 0: the problem)
 
